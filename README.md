@@ -1,8 +1,8 @@
 # midhunkumar05.github.io
 
-GitHub Pages site hosting [Eunomia](https://github.com/Qyrhal/Eunomia): the landing page, docs viewer and installer live in `eunomia/` and are served at https://midhunkumar05.github.io/eunomia/. The root `index.html` redirects there.
+GitHub Pages site. The root `index.html` is Midhun Kumar's portfolio: one static HTML file with inline CSS, no JavaScript and no build step.
 
-Install: `curl -fsSL https://midhunkumar05.github.io/eunomia/install.sh | bash`
+`eunomia/install.sh` is the old Eunomia installer, kept so existing `curl -fsSL https://midhunkumar05.github.io/eunomia/install.sh | bash` commands keep working. Eunomia is now [Cupel](https://github.com/Cashara-io/cupel); its page lives at https://paperlesslabs.ai/cupel.
 
 `homelab/` is a launcher page for the self-hosted apps on the home k3s cluster (links to https://*.midhun.qzz.io, all behind Google SSO), served at https://midhunkumar05.github.io/homelab/.
 

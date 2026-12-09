@@ -2,13 +2,290 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Eunomia</title>
+<title>Midhun Kumar</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=/eunomia/">
-<link rel="canonical" href="https://midhunkumar05.github.io/eunomia/">
-<script>location.replace("/eunomia/" + location.search + location.hash);</script>
+<meta name="description" content="Midhun Kumar: forward deployed engineer and founder in Melbourne. Lead AI Forward Deployed Engineer at Build Paperless, founder of Korvant, creator of Cupel.">
+<meta property="og:title" content="Midhun Kumar">
+<meta property="og:description" content="Forward deployed engineer and founder in Melbourne. Lead AI Forward Deployed Engineer at Build Paperless, founder of Korvant, creator of Cupel.">
+<meta property="og:url" content="https://midhunkumar05.github.io/">
+<link rel="canonical" href="https://midhunkumar05.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e30613'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='20' fill='%23ffffff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #ffffff; --ink: #0a0a0a; --dim: #6b6b6b; --rule: #0a0a0a; --hair: #dcdcdc; --accent: #e30613;
+  --sans: "Helvetica Neue", Helvetica, "Neue Haas Grotesk Text Pro", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0a0a0a; --ink: #f2f2f2; --dim: #8f8f8f; --rule: #f2f2f2; --hair: #2a2a2a; --accent: #ff3b30; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.5 var(--sans); -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+
+nav {
+  display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between;
+  padding: 28px 0; font-size: 14px;
+}
+nav a { text-decoration: none; }
+nav .me { font-weight: 700; }
+nav div { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+
+header { padding: clamp(96px, 16vw, 240px) 0 clamp(96px, 14vw, 200px); }
+h1 {
+  margin: 0 0 0 -.05em; font-weight: 700; letter-spacing: -.055em; line-height: .86;
+  font-size: clamp(72px, 17vw, 248px);
+}
+h1 i { color: var(--accent); font-style: normal; }
+.lede { max-width: 30em; margin: clamp(48px, 7vw, 96px) 0 0 25%; font-size: clamp(20px, 2vw, 26px); line-height: 1.3; letter-spacing: -.01em; }
+.where { margin: 28px 0 0 25%; font-size: 14px; color: var(--dim); }
+
+section {
+  display: grid; grid-template-columns: 1fr 3fr; gap: 24px 0;
+  padding: 28px 0 clamp(120px, 16vw, 240px); border-top: 2px solid var(--rule);
+}
+h2 { margin: 0; font-size: 14px; font-weight: 700; }
+h2 b { display: inline-block; min-width: 2.4em; font-weight: 400; color: var(--accent); }
+p { margin: 0 0 1em; max-width: 34em; }
+h3 { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.meta { margin: 6px 0 14px; font-size: 14px; line-height: 1.4; color: var(--dim); }
+.item { padding: 0 0 clamp(72px, 9vw, 128px); }
+.item:last-child { padding-bottom: 0; }
+.item p { margin-bottom: 12px; }
+.job { display: grid; grid-template-columns: 1fr 2fr; }
+.job > .meta { margin: 6px 0 0; font-variant-numeric: tabular-nums; }
+.tags { margin: 0; font-size: 14px; line-height: 1.6; color: var(--dim); }
+.links { font-size: 14px; font-weight: 700; }
+.links a { margin-right: 24px; }
+.feature h3 { font-size: clamp(64px, 11vw, 168px); line-height: .86; letter-spacing: -.055em; margin: 0 0 20px -.05em; }
+.more { margin-top: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 48px 40px; padding-top: 28px; border-top: 1px solid var(--hair); }
+.more h3 { font-size: 17px; letter-spacing: -.01em; }
+.more h3 a { text-decoration: none; }
+.more p { font-size: 15px; margin: 8px 0 0; color: var(--dim); }
+.contact { font-size: clamp(28px, 4.4vw, 64px); font-weight: 700; line-height: 1.05; letter-spacing: -.04em; max-width: 16em; }
+footer { padding: 28px 0 56px; border-top: 2px solid var(--rule); font-size: 14px; color: var(--dim); }
+
+summary { list-style: none; cursor: pointer; position: relative; padding-right: 48px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 0; top: 0; font-size: 28px; line-height: 1; font-weight: 400; color: var(--accent); }
+details[open] > summary::after { content: "\2212"; }
+summary:hover h3 { color: var(--accent); }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+summary .meta { margin-bottom: 0; }
+details[open] > summary { margin-bottom: 24px; }
+.tagline { margin: 0; font-size: clamp(18px, 1.8vw, 22px); color: var(--dim); }
+.feature summary::after { font-size: clamp(40px, 6vw, 72px); }
+
+@media (max-width: 760px) {
+  .wrap { padding: 0 20px; }
+  section { grid-template-columns: 1fr; padding-bottom: 88px; }
+  .job { grid-template-columns: 1fr; gap: 4px; }
+  .lede, .where { margin-left: 0; }
+  .item { padding-bottom: 64px; }
+}
+</style>
 </head>
 <body>
-<p><a href="/eunomia/">Continue to Eunomia</a></p>
+<div class="wrap">
+
+<nav aria-label="Sections">
+  <a class="me" href="#top">Midhun Kumar</a>
+  <div>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#press">Press</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header id="top">
+  <h1>Midhun<br>Kumar<i>.</i></h1>
+  <p class="lede">I build things, ship them, scale them and find real users. Lead AI Forward Deployed Engineer at Build Paperless, founder of Korvant, and creator of Cupel, open-source shared memory for AI agents.</p>
+  <p class="where">Melbourne, Australia · Computer Science at Monash University</p>
+</header>
+
+<main>
+<section id="about">
+  <h2><b>01</b> About</h2>
+  <div>
+    <p>I'm a forward deployed engineer and founder, and I'm finishing a Computer Science degree at Monash University in 2027. Friends call me Middy. I'm obsessed with optimisation.</p>
+    <p>Most of what I build starts with an operational problem I've seen up close. Working behind the bar at Dorset Gardens Hotel showed me how hard it is to keep RSA certificates, gaming licence obligations and AML/CTF compliance in order across several venues. That became Sentinel, the compliance platform I build at Korvant.</p>
+    <p>I work across the full stack: Django and Python or Rust on the backend, Next.js and TypeScript on the frontend, and Kubernetes underneath. I also run my own homelab cluster, which is where most of my side projects live.</p>
+    <p class="tags">Python · Django · Rust · TypeScript · Next.js · PostgreSQL · SurrealDB · Supabase · Redis · Docker · Kubernetes · ArgoCD · Proxmox · Linux</p>
+  </div>
+</section>
+
+<section id="work">
+  <h2><b>02</b> Work</h2>
+  <div>
+    <div class="item job">
+      <p class="meta">Jul 2026 — now</p>
+      <details>
+        <summary>
+        <h3>Lead AI Forward Deployed Engineer</h3>
+        <p class="meta"><a href="https://buildpaperless.com.au" rel="noopener">Build Paperless AI</a> · Sydney, remote</p>
+        </summary>
+        <p>I solo developed <a href="#projects">Cupel</a>, an AI-native fabric for continuous memory recall that works with any agent and any harness. I also build custom software one on one with construction clients, work that increased revenue by 450%, and I'm researching agent memory management with CSIRO.</p>
+        <p class="tags">AI agents · Agent memory · Next.js · Supabase</p>
+      </details>
+    </div>
+
+    <div class="item job">
+      <p class="meta">Apr 2026 — now</p>
+      <details>
+        <summary>
+        <h3>Systems and Infrastructure Officer</h3>
+        <p class="meta"><a href="https://monashautomation.com" rel="noopener">Monash Automation</a> · Student engineering team</p>
+        </summary>
+        <p>Robotics and AI. I'm the sole engineer of Tamarin, an autonomous, sovereign AI agent in the spirit of Jarvis: it controls the team's tools, services and custom inventory management, running on llama.cpp with a self-learning RLM agent harness. I also run the team's Kubernetes and Proxmox infrastructure and its private network.</p>
+        <p class="tags">llama.cpp · Kubernetes · Proxmox · Netbird · Tailscale · Authentik</p>
+      </details>
+    </div>
+
+    <div class="item job">
+      <p class="meta">Nov 2025 — now</p>
+      <details>
+        <summary>
+        <h3>Founder</h3>
+        <p class="meta"><a href="https://korvant.au" rel="noopener">Korvant</a> · Compliance</p>
+        </summary>
+        <p>I founded and built Korvant, whose platform Sentinel manages compliance and certificates for 400 people across 7 hospitality venues. I run the DevOps, CI/CD, hosting and deployment myself, and got operating costs down to $5 a month.</p>
+        <p class="tags">Django · Next.js · PostgreSQL · Redis · AWS S3 · Docker</p>
+      </details>
+    </div>
+
+    <div class="item job">
+      <p class="meta">Mar 2024 — now</p>
+      <details>
+        <summary>
+        <h3>Founder and Managing Director</h3>
+        <p class="meta"><a href="https://conduitmgmt.com" rel="noopener">Conduit Management</a> · Strategic consultancy</p>
+        </summary>
+        <p>A strategic consultancy working with venture capital and private equity firms. Our work has helped clients generate over $250k in tracked revenue. I exhibited and spoke at The Business Show Australia in Sydney, and I write a newsletter with 30+ active subscribers.</p>
+      </details>
+    </div>
+
+    <div class="item job">
+      <p class="meta">Jan 2024 — now</p>
+      <details>
+        <summary>
+        <h3>Bartender, Waiter and Stocktaker</h3>
+        <p class="meta"><a href="https://www.dorsetgardenshotel.com.au/" rel="noopener">Dorset Gardens Hotel</a></p>
+        </summary>
+        <p>A high-volume venue with gaming, bistro and nightclub. I've been its primary stocktaker since July 2025. This job is where Sentinel came from.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2><b>03</b> Projects</h2>
+  <div>
+    <details class="item feature">
+      <summary>
+        <h3>Cupel</h3>
+        <p class="tagline">Shared memory for the AI apps you already use.</p>
+      </summary>
+      <p class="meta">Formerly Eunomia · Open source, MIT · Rust · By Paperless Labs</p>
+      <p>Shared memory for the AI apps you already use. Tell one app something once and every app you connect can remember it. Cupel keeps people, projects, decisions and documents in vaults you host and own, and Claude, ChatGPT, Codex, Cursor and other agents recall them over MCP or REST with semantic, keyword and graph search.</p>
+      <p>I built it solo. It started as my own project, Eunomia, and is now a Paperless Labs product with a hosted version for teams. The backend is Rust on SurrealDB, the frontend is Next.js, and it installs with one command.</p>
+      <p class="links"><a href="https://paperlesslabs.ai/cupel" rel="noopener">paperlesslabs.ai/cupel ↗</a><a href="https://github.com/Cashara-io/cupel" rel="noopener">Source ↗</a><a href="https://paperlesslabs.ai/cupel/blogs" rel="noopener">Writing ↗</a></p>
+    </details>
+
+    <details class="item feature">
+      <summary>
+        <h3>Sentinel</h3>
+        <p class="tagline">Compliance software for hospitality venues.</p>
+      </summary>
+      <p class="meta">Korvant · Multi-tenant SaaS · Django and Next.js</p>
+      <p>Compliance software for gaming-licensed hotels, pubs and hospitality groups. It tracks staff certifications (RSA, Food Safety, First Aid), automates AML/CTF compliance workflows and shows every venue in one dashboard. It manages 400 people across 7 venues and costs $5 a month to run.</p>
+      <p class="links"><a href="https://demo.korvant.au" rel="noopener">Live demo ↗</a><a href="https://korvant.au" rel="noopener">korvant.au ↗</a></p>
+    </details>
+
+    <details class="item feature">
+      <summary>
+        <h3>Tamarin</h3>
+        <p class="tagline">An autonomous AI agent that runs a student engineering team's tools.</p>
+      </summary>
+      <p class="meta">Monash Automation · llama.cpp · Self-hosted</p>
+      <p>An autonomous, sovereign AI agent for the team, in the spirit of Jarvis. It controls the team's tools, services and custom inventory management, and runs on local models with a self-learning RLM agent harness. I'm its sole engineer.</p>
+      <p class="links"><a href="https://monashautomation.com" rel="noopener">monashautomation.com ↗</a></p>
+    </details>
+
+    <details class="item rest">
+      <summary><h3>9 more projects</h3></summary>
+    <div class="more">
+      <div>
+        <h3><a href="https://github.com/monashautomation/discordbot" rel="noopener">Monash Automation Discord bot ↗</a></h3>
+        <p>A no-code workflow automation platform for Discord: build trigger-and-action workflows in a web dashboard and the bot runs them. Django and Next.js.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/Ares" rel="noopener">Ares ↗</a></h3>
+        <p>A desktop AI coding assistant built on Electron and React. Works with any OpenAI-compatible model.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/Qvoice" rel="noopener">Qvoice ↗</a></h3>
+        <p>Local voice-to-text for macOS. Double-tap Control to record, again to transcribe and paste, all on-device.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/supersearch-ai" rel="noopener">supersearch-ai ↗</a></h3>
+        <p>A web search and scraping MCP server with 25+ tools over SSE, running in Docker.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/Monday" rel="noopener">Monday ↗</a></h3>
+        <p>A lightweight voice assistant modelled on Jarvis. A proof of concept more than a product.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/Clawdmeter-hermes" rel="noopener">Clawdmeter-hermes ↗</a></h3>
+        <p>Firmware in C for a small AMOLED desk display that tracks a local Hermes agent's scheduled jobs.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/dotclaude-setup.md" rel="noopener">dotclaude-setup.md ↗</a></h3>
+        <p>One setup file that configures a project's .claude folder with DO-178B/C-style quality tracking.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/free-proxy-generator-python" rel="noopener">free-proxy-generator ↗</a></h3>
+        <p>A small Python validator that checks public proxy lists and keeps the ones that work.</p>
+      </div>
+      <div>
+        <h3><a href="https://github.com/Qyrhal/Munch-App" rel="noopener">Munch ↗</a></h3>
+        <p>MonFood, a food app for Monash students, built in TypeScript.</p>
+      </div>
+    </div>
+    </details>
+  </div>
+</section>
+
+<section id="press">
+  <h2><b>04</b> Press</h2>
+  <div>
+    <div class="item">
+      <h3><a href="https://xenon.global/company/monash-automation-portable-homelab-cluster/" rel="noopener">How Monash Automation Built a Portable Homelab Cluster to Give 70 Students Their Own Server ↗</a></h3>
+      <p class="meta">XENON · 30 Nov 2026</p>
+      <p>A case study on the portable Proxmox cluster our Systems and Infrastructure team built from eight Dell PowerEdge servers: 128 cores and 1 TB of memory that gave around 70 students a Linux virtual machine each for a three-hour homelab workshop. I was on the project team.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><b>05</b> Contact</h2>
+  <p class="contact">
+    Find me on <a href="https://www.linkedin.com/in/themidhun/" rel="noopener me">LinkedIn</a> or <a href="https://github.com/Qyrhal" rel="noopener me">GitHub</a>. For Sentinel, go through <a href="https://korvant.au" rel="noopener">Korvant</a>.
+  </p>
+</section>
+</main>
+
+<footer>© 2026 Midhun Kumar · One HTML file, no build step</footer>
+
+</div>
 </body>
 </html>
