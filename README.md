@@ -1,6 +1,6 @@
 # midhunkumar05.github.io
 
-GitHub Pages site. The root `index.html` is Midhun Kumar's portfolio: one static HTML file with inline CSS, no JavaScript and no build step.
+GitHub Pages site. The root `index.html` is Midhun Kumar's personal site, laid out as order dockets: one static HTML file with inline CSS and an embedded font (Archivo, SIL OFL 1.1), no JavaScript and no build step.
 
 `eunomia/install.sh` is the old Eunomia installer, kept so existing `curl -fsSL https://midhunkumar05.github.io/eunomia/install.sh | bash` commands keep working. Eunomia is now [Cupel](https://github.com/Cashara-io/cupel); its page lives at https://paperlesslabs.ai/cupel.
 
